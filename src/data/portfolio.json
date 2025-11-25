@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "title": "Sample Project 1",
+    "description": "This is a detailed description of the first sample project. You can write about the production process, the client's request, and the outcome here.",
+    "youtubeId": "dQw4w9WgXcQ",
+    "thumbnail": "https://placehold.co/600x400/EEE/31343C?text=Sample+Project+1",
+    "date": "2025-10-15"
+  },
+  {
+    "id": "2",
+    "title": "Sample Project 2",
+    "description": "This is a detailed description of the second sample project. Explain the unique challenges and creative solutions implemented in this video.",
+    "youtubeId": "o-YBDTqX_ZU",
+    "thumbnail": "https://placehold.co/600x400/EEE/31343C?text=Sample+Project+2",
+    "date": "2025-11-01"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "siteName": "My Video Portfolio",
+  "author": "Your Name",
+  "jobTitle": "Video Creator",
+  "social": {
+    "x": "https://x.com/your_account",
+    "youtube": "https://youtube.com/your_channel",
+    "instagram": "https://instagram.com/your_account"
+  },
+  "contactEmail": "your.email@example.com"
+}

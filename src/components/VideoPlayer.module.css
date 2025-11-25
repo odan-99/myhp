@@ -1,0 +1,28 @@
+/* VideoPlayerコンポーネント (src/components/VideoPlayer.tsx) で使われるスタイルです */
+
+/* 
+  動画をレスポンシブ対応させ、アスペクト比を16:9に保つためのコンテナのスタイル。
+  これは「Padding-Top Hack」と呼ばれる古典的なCSSテクニックです。
+*/
+.videoContainer {
+  position: relative; /* 子要素(iframe)を絶対配置するための基準点となります */
+  /* 
+    padding-bottom: 56.25%; は、コンテナの幅に対して高さを56.25%に設定します。
+    9 / 16 = 0.5625 なので、これでアスペクト比が16:9に保たれます。
+  */
+  padding-bottom: 56.25%;
+  height: 0; /* 高さを0にすることで、padding-bottomが高さとして機能します */
+  overflow: hidden; /* はみ出した要素を非表示に */
+  max-width: 100%; /* 最大幅を100%に */
+  background: #000; /* 動画読み込み中の背景色 */
+  border-radius: var(--border-radius); /* 角の丸み */
+}
+
+/* videoContainer内のiframeに対するスタイル */
+.videoContainer iframe {
+  position: absolute; /* 親要素(.videoContainer)を基準に絶対配置します */
+  top: 0; /* 上端に配置 */
+  left: 0; /* 左端に配置 */
+  width: 100%; /* 幅を親要素いっぱいに */
+  height: 100%; /* 高さを親要素いっぱいに */
+}

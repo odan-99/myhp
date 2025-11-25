@@ -1,0 +1,59 @@
+/* ContactPageコンポーネント (src/app/contact/page.tsx) で使われるスタイルです */
+
+/* ページ全体のコンテナのスタイル */
+.container {
+  text-align: center; /* テキストを中央揃えに */
+  padding: 2rem 0; /* 上下に2remの余白 */
+}
+
+/* ページタイトルのスタイル */
+.title {
+  margin-bottom: 1rem; /* 下側の余白 */
+}
+
+/* リード文 (導入文) のスタイル */
+.lead {
+  font-size: 1.2rem; /* 文字サイズ */
+  color: #ccc; /* 文字色 */
+  max-width: 600px; /* 最大幅を指定 */
+  margin: 0 auto 2rem auto; /* 上下左右の余白。左右をautoにすることで中央揃えになる */
+}
+
+/* メールアドレスのリンクのスタイル */
+.emailLink {
+  display: inline-block; /* インラインブロック要素として表示 */
+  font-size: 1.2rem; /* 文字サイズ */
+  font-weight: 600; /* 文字の太さ */
+  padding: 0.8rem 1.6rem; /* 内側の余白 */
+  background-color: var(--card-rgb); /* 背景色 */
+  border: 1px solid var(--card-border-rgb); /* 境界線 */
+  border-radius: var(--border-radius); /* 角の丸み */
+  margin-bottom: 3rem; /* 下側の余白 */
+  transition: background-color 0.2s, border-color 0.2s; /* アニメーション効果 */
+}
+
+/* メールアドレスのリンクにマウスカーソルが乗ったときのスタイル */
+.emailLink:hover {
+  background-color: var(--secondary-glow); /* 背景色を変更 */
+  border-color: #444; /* 境界線の色を変更 */
+}
+
+/* 「You can also find me on」のタイトルのスタイル */
+.socialTitle {
+  font-size: 1.1rem; /* 文字サイズ */
+  color: #aaa; /* 文字色 */
+  margin-bottom: 1rem; /* 下側の余白 */
+}
+
+/* SNSリンク全体のコンテナのスタイル */
+.socialLinks {
+  display: flex; /* Flexboxレイアウトを適用 */
+  justify-content: center; /* アイテムを中央に配置 */
+  gap: 2rem; /* アイテム間の余白 */
+}
+
+/* 各SNSリンク (aタグ) のスタイル */
+.socialLinks a {
+  font-size: 1.1rem; /* 文字サイズ */
+  font-weight: 500; /* 文字の太さ */
+}

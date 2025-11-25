@@ -1,0 +1,15 @@
+# Node.js / Next.js プロジェクトで不要なファイルを除外
+node_modules/
+.next/
+
+# OS / IDE 由来
+.DS_Store
+*.log
+
+# 環境変数ファイル（今後追加予定）
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+node_modules

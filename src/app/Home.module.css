@@ -1,0 +1,293 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  padding: 3.5rem;
+  background: linear-gradient(135deg, rgba(15, 16, 27, 0.95), rgba(25, 18, 24, 0.9));
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 30% 40%, rgba(199, 121, 92, 0.35), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(111, 91, 133, 0.35), transparent 40%);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.heroKicker {
+  font-size: 0.95rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(245, 242, 235, 0.65);
+}
+
+.heroTitle {
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  line-height: 1.1;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.heroBody {
+  color: var(--ink-muted);
+  font-size: 1rem;
+  max-width: 520px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.primaryButton,
+.ghostButton {
+  padding: 0.85rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.primaryButton {
+  background: linear-gradient(120deg, var(--accent-rust), #dd8b63);
+  color: #120d0d;
+  box-shadow: 0 10px 40px rgba(199, 121, 92, 0.25);
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+}
+
+.ghostButton {
+  background: transparent;
+  color: var(--ink);
+  border-color: rgba(245, 242, 235, 0.3);
+}
+
+.ghostButton:hover {
+  border-color: var(--ink);
+}
+
+.heroPanel {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  background: rgba(12, 13, 19, 0.7);
+  overflow: hidden;
+}
+
+.heroGrid {
+  position: relative;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  min-height: 280px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(160deg, rgba(111, 91, 133, 0.12), rgba(47, 143, 157, 0.1));
+}
+
+.gridLine {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(0deg,
+      transparent,
+      transparent 28px,
+      rgba(255, 255, 255, 0.03) 28px,
+      rgba(255, 255, 255, 0.03) 29px),
+    repeating-linear-gradient(90deg,
+      transparent,
+      transparent 28px,
+      rgba(255, 255, 255, 0.03) 28px,
+      rgba(255, 255, 255, 0.03) 29px);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.gridBadge {
+  align-self: flex-start;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.85rem;
+  color: rgba(245, 242, 235, 0.85);
+  backdrop-filter: blur(6px);
+}
+
+.gridCopy {
+  font-size: 1.1rem;
+  color: rgba(245, 242, 235, 0.9);
+}
+
+.capabilities {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.sectionHeading p {
+  color: var(--ink-muted);
+  max-width: 520px;
+}
+
+.capabilityList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.capabilityCard {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  background: rgba(12, 13, 19, 0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 170px;
+}
+
+.capabilityCard h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.capabilityCard p {
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.featured {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.workList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+}
+
+.workCard {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  background: rgba(11, 11, 13, 0.85);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.workCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.workVisual {
+  border-radius: var(--radius-sm);
+  min-height: 150px;
+  background-size: 200% 200%;
+  animation: float 12s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.workMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.workTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.workDate {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+.cta {
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 3rem;
+  background: linear-gradient(120deg, rgba(12, 13, 19, 0.85), rgba(22, 17, 20, 0.85));
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.cta h3 {
+  font-size: 1.8rem;
+  line-height: 1.3;
+}
+
+.cta p {
+  color: var(--ink-muted);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 2.5rem;
+  }
+
+  .cta {
+    padding: 2.25rem;
+  }
+}

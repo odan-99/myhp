@@ -1,0 +1,43 @@
+/* PortfolioDetailPageコンポーネント (src/app/portfolio/[id]/page.tsx) で使われるスタイルです */
+
+/* 動画プレイヤーセクションのスタイル */
+.videoSection {
+  margin-bottom: 2rem; /* 下側の余白 */
+}
+
+/* ページタイトルのスタイル */
+.title {
+  font-size: 2.5rem; /* 文字サイズ */
+  margin-bottom: 0.5rem; /* 下側の余白 */
+}
+
+/* 日付のスタイル */
+.date {
+  font-size: 1rem; /* 文字サイズ */
+  color: #aaa; /* 文字色 */
+  margin-bottom: 2rem; /* 下側の余白 */
+}
+
+/* 詳細説明文のスタイル */
+.description {
+  line-height: 1.7; /* 行の高さ */
+  /* 
+    white-space: pre-wrap; は、元のテキストに含まれる改行やスペースをそのまま表示するための設定です。
+    これにより、JSONファイル内のdescriptionの改行が画面に反映されます。
+  */
+  white-space: pre-wrap;
+  color: #ccc; /* 文字色 */
+}
+
+/* 「一覧に戻る」リンクのスタイル */
+.backLink {
+  display: inline-block; /* インラインブロック要素として表示 */
+  margin-top: 3rem; /* 上側の余白 */
+  color: #38bdf8; /* 文字色 */
+  text-decoration: none; /* 下線を消す */
+}
+
+/* 「一覧に戻る」リンクにマウスカーソルが乗ったときのスタイル */
+.backLink:hover {
+  text-decoration: underline; /* 下線を表示する */
+}
